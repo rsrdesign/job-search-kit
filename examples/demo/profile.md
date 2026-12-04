@@ -24,6 +24,7 @@
 
 - Based in: Madrid, Spain (CET)
 - Accepted work modes: remote, or hybrid in Madrid
+- Working hours: 9:00 to 18:00 Madrid time, can start at 8:00, no evenings
 - Can work in (legally): EU
 
 ## Proof (real numbers only)

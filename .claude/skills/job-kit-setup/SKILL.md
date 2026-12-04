@@ -41,7 +41,7 @@ Write `context/evidence.md`: one line per capability or proof, with its source i
 Offer options built from the CV:
 
 1. *Required.* Target roles (multi-select, e.g. "Senior Product Designer", "Design Systems Lead", "UX/UI Designer", Other).
-2. *Required.* Where: city + the work modes you accept (Remote only / Remote or hybrid in my city / Any / Other). Anything outside them is dropped, never scored.
+2. *Required.* Where: city + the work modes you accept (Remote only / Remote or hybrid in my city / Any / Other). Anything outside them is dropped, never scored. Then, in the same step, the hours you can work in your own time zone (Usual office hours / Earliest start and latest finish / Other). Default: usual office hours, written as a range in `profile.md` under **Working hours**.
 3. Minimum salary per year (ranges as options, or "Skip").
 4. Type: Full-time / Contract / Freelance / Any.
 

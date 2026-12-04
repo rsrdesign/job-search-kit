@@ -47,6 +47,17 @@ Scheduled or unattended runs can't answer permission prompts: pre-approve the jo
 
 Drop outright: excluded roles, wrong seniority, locations the user can't work from, work modes outside **Accepted work modes** in `profile.md`, deal-breakers. A posting that asks for office days, "first months in the office" or a relocation is hybrid or on-site, even if it is tagged remote.
 
+**Real working hours.** "Remote" says where you work, not when. If the posting gives hours, core hours, a required overlap or a time zone ("9 am to 6 pm Gulf Time", "4 hours overlap with EST", "US hours"), convert them to the user's time zone (`profile.md` → Location, using the offset that applies on today's date, so summer and winter time are right) and compare with **Working hours** in `profile.md`:
+
+- Inside the user's hours, or flexible with a short overlap that fits → no change.
+- Partly outside (an early start, a late finish, more than 2 hours off) → take 10 points off "Location and work mode", and put both times in the verdict: "9:00 to 18:00 GMT+4 = 6:00 to 15:00 Madrid".
+- Mostly outside (night shifts, a full US day from Europe with no flexibility) → drop, like a work mode the user doesn't accept.
+- Not stated → no change, and say "Hours not stated" in the verdict only if the company sits in a time zone 3 or more hours away.
+
+Write the converted hours in the card's **Location** field too, so they show on the board ("Remote · 6:00 to 15:00 Madrid").
+
+**Past rejections.** If `context/rejections.md` exists, read it. When a role asks for the same thing a past rejection said was missing (for example "deep data visualisation in B2B desktop tools"), take it into account in the skills score and say so in the verdict: "Similar to the Acme rejection: they wanted data visualisation". Companies that rejected the user in the last 6 months get a "rejected on <date>" flag, like the ones in `context/closed-applications.md`.
+
 | Criterion | Weight |
 |---|---|
 | Role and specialism match target roles | 30 |

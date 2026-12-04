@@ -17,7 +17,7 @@ Only for a role the user picked. Same employers, dates, titles and numbers: only
 
 ## 1. Score before touching anything
 
-Read the whole posting.
+Read the whole posting. If `context/rejections.md` exists, read it too: when a past rejection gave a reason that applies here ("they saw the CV as more branding than product"), adjust the wording and order for it, and mention it in the wrap-up.
 
 - Denominator = each must-have requirement in the posting.
 - Per line: 1 if the base CV names it, 0.5 if partly, 0 if not.

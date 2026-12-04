@@ -33,6 +33,7 @@
 
 - Based in: {{CITY}}, {{COUNTRY}} ({{TIME_ZONE}})
 - Accepted work modes: {{MODES}}  <!-- e.g. "remote only": hybrid or office days anywhere are dropped -->
+- Working hours: {{HOURS}}  <!-- in your own time zone, e.g. "9:00 to 18:00, can start at 8:00, no evenings". Default: usual office hours where you live -->
 - Can work in (legally): {{COUNTRIES}}
 - Open to relocation: {{yes/no + where}}
 

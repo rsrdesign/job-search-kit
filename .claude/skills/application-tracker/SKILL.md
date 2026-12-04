@@ -15,7 +15,7 @@ When the user reports news ("I sent X", "Y rejected me", "interview with Z on Fr
 2. Set Status:
    - Sent → **Applied** + Applied on = the date they give (default today).
    - Left their CV with no open role (candidate profile on the careers site, open application, spontaneous email) → **Talent pool** + Applied on = that date, if `settings.md` has `Talent pool column: on`. If it's off, ask once: "Do you want a Talent pool column for these?" On Yes, add it as `notion/applications-schema.md` section 2 says and set `Talent pool column: on`; on No, use Applied and say in the card log that there was no open role.
-   - Rejection → **Rejected**.
+   - Rejection → **Rejected**, then follow "Learning from rejections" below.
    - Interview scheduled or done → **Interview**.
    - Offer → **Offer**.
    - Decided not to apply / posting closed → **Discarded**.
@@ -26,6 +26,24 @@ When the user reports news ("I sent X", "Y rejected me", "interview with Z on Fr
 Only the user can make a card Applied. Never infer it from a prepared CV.
 
 If the Mentor panel is enabled in `settings.md` and a card becomes Applied or Interview, run `network-intros` for that company. When the user says the mentor did something, follow "When the mentor acts" in that skill.
+
+## Learning from rejections
+
+A rejection with a reason is the most honest feedback the user gets. Keep it, and look for patterns.
+
+1. **Ask once for the reason**, if the user didn't give one: "Did they say why?" Accept "no". Use their words or the company's, never your own guess.
+2. **Write it in the card** under `## Rejection`: date, stage (CV screen, recruiter call, hiring manager, task, final round), the reason as they said it, and what was sent (which CV and letter, or "referral only").
+3. **Add one line to `context/rejections.md`** (create it if missing; it stays on the user's computer):
+   `YYYY-MM-DD · Company · Role · Stage · Reason · What was sent`
+   No reason given → write "No reason given". Those lines are kept but don't count for patterns.
+4. **Look for a pattern** across the last 10 rejections with a reason. When the same kind of reason shows up twice or more, tell the user in two or three lines what repeats and propose **one** concrete change, for example:
+   - "Two companies saw you as more branding than product" → lead the CV headline and summary with product, move branding lower, and only mention it when a role asks for a multidisciplinary profile.
+   - "Two said they needed data visualisation" → add it to **Roles to exclude** or **Deal-breakers** in `profile.md`, or plan a project that proves it.
+   - "Rejected twice at CV screen with the designed CV" → send the ATS CV to portals.
+5. **Never change anything on your own.** Edit `profile.md`, the base CV or `settings.md` only after the user says yes to that change, and log it in `context/rejections.md` as `YYYY-MM-DD · Change: <what changed> (after <companies>)`.
+6. One rejection is not a pattern. Don't turn a single reason into advice about the whole profile, and don't comment on the user's worth: say what the company was looking for.
+
+`job-search` reads this file to flag similar roles, and `tailor-application` reads it before writing a CV.
 
 ## Reach out yourself (optional, no mentor)
 

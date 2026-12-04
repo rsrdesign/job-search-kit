@@ -135,6 +135,8 @@ One manual step: Notion can't reorder tabs from outside, so drag **Pipeline** to
 
 Saying **"Clean up my board"** keeps the board readable: it saves a one-line summary of each closed role to `context/closed-applications.md` (so future searches still warn you about companies that said no) and moves old Discarded, Rejected and No response cards to Trash, after asking. It doesn't free blocks.
 
+When a company says no, tell the kit why (if they said). It keeps the reason in `context/rejections.md`, flags similar roles in future searches and, once the same reason comes up twice, proposes one concrete change to your CV or profile. It never edits them without asking.
+
 ## Works with
 
 The kit is plain Markdown: instructions (`AGENTS.md` / `CLAUDE.md`), skills (`.claude/skills/*/SKILL.md`) and config files. Any agent that can **read and write files, fetch web pages and use MCP** can run it.
@@ -186,7 +188,7 @@ Job search/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.6.5**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.6.6**.
 
 ## License
 

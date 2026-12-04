@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.6 · 2026-12-04
+
+- **Real working hours in the Match.** "Remote" says where you work, not when. Your profile now has **Working hours** (setup asks, in your own time zone), and `job-search` converts any hours in a posting to your time zone, with summer and winter time: "9 am to 6 pm Gulf Time" becomes "6:00 to 15:00 Madrid". Partly outside your hours takes 10 points off and says why; mostly outside (night shifts, a full US day from Europe) is dropped. The converted hours show on the card's Location.
+- **Learning from rejections.** When you report a rejection, the tracker asks once for the reason, writes it in the card with the stage and what you sent, and adds a line to `context/rejections.md` (git-ignored). When the same kind of reason comes up twice, it tells you what repeats and proposes one concrete change (CV headline, a deal-breaker, which CV to send), and only edits your profile or CV after you say yes. `job-search` flags new roles that ask for what a past rejection said was missing, and `tailor-application` reads the file before writing.
+
 ## 0.6.5 · 2026-11-27
 
 - **`pdf_metadata.py` now rewrites the XMP metadata too.** Figma stores the frame name (with company and date) as the XMP title, and Acrobat, Preview and some ATS parsers read XMP before the document info, so the old name could still show up. The XMP now matches the title, author, subject, keywords and language you pass.

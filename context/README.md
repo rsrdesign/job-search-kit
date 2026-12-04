@@ -9,6 +9,7 @@ Good things to add:
 - `evidence.md`: written by setup from all of the above; what the match score is based on. Edit it whenever you remember something.
 - `portfolio.md` with your portfolio URL and 2 to 3 lines per case study.
 - Case study write-ups, performance reviews, recommendations.
+- `rejections.md`: written by the tracker when a company says no. One line per rejection with the stage and the reason they gave, so the kit can spot patterns and propose one change at a time. Never shared.
 - `notes.md`: anything else (why you're leaving, what you're proud of, what you never want to do again).
 
 The kit only uses facts found here, in `config/profile.md` or in your base CV (Figma, Word, Pages or Google Docs).
