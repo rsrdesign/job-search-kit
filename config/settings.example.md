@@ -72,7 +72,7 @@ Parts the kit is allowed to rewrite, by the heading or first words of the paragr
 
 - Applications folder: {{ABSOLUTE_PATH}}
 - Working names (Figma frames, document copies): `CV_{{First_Last}}_{lang} (Company) YYYY-MM-DD`, `CV_{{First_Last}}_{lang} ATS (Company) YYYY-MM-DD`, `CoverLetter_{{First_Last}}_{lang} (Company) YYYY-MM-DD`
-- PDF names (the files you send, no company or date): EN `{{First_Last}}_CV.pdf`, `{{First_Last}}_CV_ATS.pdf`, `{{First_Last}}_Cover_Letter.pdf` · ES `{{First_Last}}_CV.pdf`, `{{First_Last}}_CV_ATS.pdf`, `{{First_Last}}_Carta.pdf`  <!-- the company folder keeps them apart -->
+- PDF names (the files you send, no company or date): EN `{{First_Last}}_CV.pdf` (one-column version), `{{First_Last}}_CV_Compact.pdf` (designed version), `{{First_Last}}_Cover_Letter.pdf` · ES `{{First_Last}}_CV.pdf`, `{{First_Last}}_CV_Compacto.pdf`, `{{First_Last}}_Carta.pdf`  <!-- never "ATS" in a file name: the recruiter sees it. Without an ATS version, the designed CV is just `_CV.pdf`. If your designed CV isn't one page, pick another word (e.g. `_CV_Visual`). The company folder keeps them apart -->
 - PDF author: {{First Last}}  <!-- written into every exported PDF, with a neutral title -->
 - Active-process prefix: `*`
 

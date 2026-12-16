@@ -14,6 +14,7 @@ When the user reports news ("I sent X", "Y rejected me", "interview with Z on Fr
 1. Find the card (company + role). If it doesn't exist, create it.
 2. Set Status:
    - Sent → **Applied** + Applied on = the date they give (default today).
+     - **Keep what was sent.** Add `## Application sent · YYYY-MM-DD` to the card: where they applied (portal or email), which files went (e.g. one-column CV + letter), and every answer they gave in the form: salary or rate asked, availability date, work permit, notice period, and the written answers (short summary of each). If they shared a screenshot of the form, upload it to the card (Notion file upload) under that heading. Forms often disappear after sending, and these answers are what the interviewer will have in front of them.
    - Left their CV with no open role (candidate profile on the careers site, open application, spontaneous email) → **Talent pool** + Applied on = that date, if `settings.md` has `Talent pool column: on`. If it's off, ask once: "Do you want a Talent pool column for these?" On Yes, add it as `notion/applications-schema.md` section 2 says and set `Talent pool column: on`; on No, use Applied and say in the card log that there was no open role.
    - Rejection → **Rejected**, then follow "Learning from rejections" below.
    - Interview scheduled or done → **Interview**.

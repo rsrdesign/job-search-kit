@@ -76,18 +76,19 @@ PDFs are the version that gets sent, so they are made **after** the user has rev
 
 When the user says "export", "looks good", "approved" (or the setting is automatic):
 
-1. Export both frames as PDF (`download_assets` with format `pdf`, or `exportAsync` if your client returns bytes). Save them in `*<Company>/` with the neutral PDF names from `settings.md` (default `<First_Last>_CV.pdf` and `<First_Last>_Cover_Letter.pdf`, or `_Carta.pdf` in Spanish). No company and no date in the file name: the attachment keeps its name when it's sent or forwarded, and the folder already says which company it's for. Frames keep the company and date; only the PDFs are neutral.
+1. Export both frames as PDF (`download_assets` with format `pdf`, or `exportAsync` if your client returns bytes). Save them in `*<Company>/` with the neutral PDF names from `settings.md`: by default the designed CV is `<First_Last>_CV_Compact.pdf` (`_CV_Compacto.pdf` in Spanish) when there is an ATS version, or `<First_Last>_CV.pdf` when there isn't, and the letter is `<First_Last>_Cover_Letter.pdf` (`_Carta.pdf` in Spanish). No company and no date in the file name: the attachment keeps its name when it's sent or forwarded, and the folder already says which company it's for. Frames keep the company and date; only the PDFs are neutral.
    - If your environment can't reach figma.com directly, download them through a browser tool (e.g. Claude in Chrome) (open `https://www.figma.com/robots.txt`, `fetch` each asset URL, save them with an `<a download>`; bundle several files in one zip to avoid the multiple-downloads block) and move them from Downloads into the folder. This needs the agent to have access to your **Downloads** folder as well as the applications folder (in the Claude desktop app: grant both folders when asked). Without it, the PDFs stay in Downloads and you move them yourself.
-2. Export the ATS CV too: `<First_Last>_CV_ATS.pdf`. If it has one frame per page, merge them into one PDF (e.g. pypdf).
+2. Export the ATS CV too, as `<First_Last>_CV.pdf`: it's the one that goes to portals and forms, so it gets the plain name. Never put "ATS" in a file name or a PDF title: the recruiter sees both, and it reads like a version made to beat a filter. If it has one frame per page, merge them into one PDF (e.g. pypdf).
 3. **Document properties.** Set them on every PDF, after merging (merging drops them), with `scripts/pdf_metadata.py` (needs pypdf) or the same calls in your own code:
-   - **Title**: `<Full name> · CV`, `<Full name> · CV (ATS)` or `<Full name> · Cover letter`. Not the target company, in case the file is forwarded.
+   - **Title**: `<Full name> · CV`, `<Full name> · CV (Compact)` or `<Full name> · Cover letter`. Not the target company, in case the file is forwarded.
    - **Author**: `PDF author` in `settings.md`.
    - **Subject**: the tailored headline.
    - **Keywords**: the tailored skills, comma-separated.
    - **Language**: the CV language (`/Lang`, e.g. `en-GB`, `es`), so screen readers and parsers read it right.
    - **Show the title, not the file name** when the PDF opens (`/DisplayDocTitle`).
    They make the file look finished and searchable in a recruiter's inbox or drive and help screen readers. ATS mainly read the text itself, so they don't replace a clean one-column CV.
-4. If the user edits Figma later, export again on request and overwrite.
+4. **File size.** Many portals cap uploads at 2 MB, and some reject files under the limit they show. Figma exports often land at 2 to 2.5 MB because of the numbers in each page's drawing commands. If a PDF is over 1.8 MB (or a portal rejects it), run `scripts/pdf_shrink.py <in.pdf> <out.pdf>` (needs pikepdf) after the properties step: it rounds those numbers and recompresses, usually about a third smaller, with the same look and the text still selectable. Check the result opens and the text extracts, then replace the original.
+5. If the user edits Figma later, export again on request and overwrite.
 
 ## 5c. Text mode (no Figma)
 
@@ -118,5 +119,5 @@ If `settings.md` has `CV source: document`. Same idea as Figma: the base files s
 - ATS coverage before → after as % (e.g. `64% → 86%`), and a short list of what changed. Only real experience counts: if a requirement is still missing, it stays missing.
 - Real gaps worth preparing for the interview.
 - Link to the Figma section (or the document copies, or the Markdown files) and the folder path. Ask: "Review it and tell me when to export the PDFs."
-- Which file to send: the **ATS version** for job portals and application forms; the **designed version** when a person asks for it directly (a recruiter, a hiring manager, an email).
+- Which file to send: `<First_Last>_CV.pdf` (the one-column version) for job portals and application forms; the **designed version** (`_CV_Compact.pdf`) when a person asks for it directly (a recruiter, a hiring manager, an email).
 - In Notion (`application-tracker`): Status "CV ready", Figma CV (or the link to the document copy), Folder and **ATS coverage** (the after %, as a number) filled, plus the covered / partial / missing list in the card body, Next action "Review CV + cover letter and send", Next action date today + 1. Do not mark as Applied.

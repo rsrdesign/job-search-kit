@@ -164,7 +164,7 @@ job-search-kit/
 │   ├── tailor-application/
 │   ├── application-tracker/
 │   └── network-intros/       # optional
-├── scripts/                  # small helpers (PDF properties)
+├── scripts/                  # small helpers (PDF properties and size)
 └── examples/                 # demo profile ("Run the demo") and a sample network CSV
 ```
 
@@ -173,8 +173,8 @@ Your applications folder (outside the repo) ends up like:
 ```
 Job search/
 ├── *Acme/                      # * = active process
-│   ├── Alex_Doe_CV.pdf                 # neutral names: these get sent
-│   ├── Alex_Doe_CV_ATS.pdf
+│   ├── Alex_Doe_CV.pdf                 # neutral names: these get sent (one-column, for portals)
+│   ├── Alex_Doe_CV_Compact.pdf         # the designed version, for people
 │   ├── Alex_Doe_Cover_Letter.pdf
 │   └── CoverLetter_Alex_Doe_en (Acme) 2026-11-17.txt   # paste-ready text for forms
 └── Globex/                     # closed process
@@ -188,7 +188,7 @@ Job search/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.6.6**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.0**.
 
 ## License
 

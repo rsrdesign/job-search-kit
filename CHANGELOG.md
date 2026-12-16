@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0 · 2026-12-16
+
+- **No "ATS" in file names.** The one-column CV, the one that goes to portals and forms, is now simply `Alex_Doe_CV.pdf`, and the designed version is `Alex_Doe_CV_Compact.pdf` (`_CV_Compacto.pdf` in Spanish). The PDF title follows: `Alex Doe · CV` and `Alex Doe · CV (Compact)`. Recruiters see the file name, and "ATS" reads like a version made to beat a filter rather than your CV. Without an ATS version, the designed CV keeps the plain `_CV.pdf`. If your designed CV isn't one page, pick another word in `settings.md`.
+- **New `scripts/pdf_shrink.py`.** Many portals cap uploads at 2 MB, and some reject files under the limit they show. Figma exports often land at 2 to 2.5 MB because of the long decimal numbers in each page's drawing commands. The script rounds them and recompresses: about a third smaller, same look, text still selectable and readable by an ATS, properties kept. `tailor-application` runs it when a PDF is over 1.8 MB or a portal rejects it.
+- **Location checked on the employer's page.** Aggregators often show the city of a search, a head office or an old copy of the role. `job-search` now confirms city and work mode on the employer's own board, trusts it when they differ, and scores the location again (a role that moves outside your location rule is Skip). If it can't confirm, the card says so.
+- **What you sent stays in the card.** When you say you applied, the tracker adds an "Application sent" section to the card: where, which files, and every answer you gave in the form (salary or rate, availability, permits, notice period, a summary of each written answer), plus the form screenshot if you share one. Forms disappear after sending, and these answers are what the interviewer has in front of them.
+
 ## 0.6.6 · 2026-12-04
 
 - **Real working hours in the Match.** "Remote" says where you work, not when. Your profile now has **Working hours** (setup asks, in your own time zone), and `job-search` converts any hours in a posting to your time zone, with summer and winter time: "9 am to 6 pm Gulf Time" becomes "6:00 to 15:00 Madrid". Partly outside your hours takes 10 points off and says why; mostly outside (night shifts, a full US day from Europe) is dropped. The converted hours show on the card's Location.
