@@ -30,7 +30,7 @@ No Figma, no Notion, no keys. Download the repo (see step 1 below), open the fol
    Clone https://github.com/rsrdesign/job-search-kit into a new folder on my computer (for example Documents/job-search-kit) and open it.
    ```
 
-   Or on GitHub click **Use this template** (your own copy) or **Code → Download ZIP**, unzip it and open the folder with your agent.
+   Cloning is the easiest way to get updates later (see [Updating](#updating)). You can also click **Use this template** on GitHub (your own copy) or **Code → Download ZIP**, unzip it and open the folder with your agent.
 2. **Add your CV.** Drop it into the kit's `context/` folder. Also share your LinkedIn profile: its URL if your agent has a browser where you're signed in to LinkedIn (it reads your own profile once and saves it in `context/`), or the PDF (your profile → **More → Save to PDF**). It often has roles and projects your CV leaves out.
 3. **Say "Set up my job search kit".** It reads your CV first, then asks only what it can't work out, in a short 4-step form (about 5 minutes):
 
@@ -187,9 +187,19 @@ Job search/
 - A mentor's contacts are their personal data. Only use them with consent and never publish them.
 - Respect job boards' terms. For LinkedIn, paste the link or the text; the kit doesn't scrape it.
 
+## Updating
+
+The kit keeps improving. Your copy doesn't change on its own: when you want the new version, say **"Update the kit"**. Your agent gets the latest files, tells you what's new since your version, asks only about new settings, and offers to add any new Notion fields. Your profile, settings, CV and keys are never touched: they're git-ignored.
+
+- **Cloned:** one step (`git pull`).
+- **Fork or Use this template:** the first update links your copy to this repo; after that it's just as quick.
+- **ZIP:** the agent unzips the new version next to the old one and moves your `config/` and `context/` across.
+
+Keep your own changes in `config/` and `context/`. If you edit a skill, an update may clash with it; the agent will show you and ask before changing anything.
+
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.3**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.4**.
 
 ## License
 

@@ -2,6 +2,8 @@
 
 > Filled in by `job-kit-setup`. Technical wiring only; personal facts go in `profile.md`.
 
+- Kit version: {{0.0.0}}  <!-- written by setup and by "update the kit"; used to show what changed since -->
+
 ## CV source
 
 - CV source: {{figma | document | text}}  <!-- document = Word, Pages or Google Docs copies; text = Markdown → PDF -->

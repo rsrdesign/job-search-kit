@@ -1,6 +1,6 @@
 ---
 name: job-kit-setup
-description: First-run setup for the job search kit. Runs a short step-by-step form (4 steps, few questions), reads the user's CV and context to fill the rest, wires Figma, Notion and folders, and writes config/profile.md, config/settings.md and config/sources.md.
+description: First-run setup for the job search kit, and "update the kit" to bring a copy up to date. Runs a short step-by-step form (4 steps, few questions), reads the user's CV and context to fill the rest, wires Figma, Notion and folders, and writes config/profile.md, config/settings.md and config/sources.md.
 ---
 
 # Job kit setup
@@ -83,7 +83,7 @@ Then one optional question: "Sometimes you'll want to send your CV to a company 
 
 1. **Layer map** (Figma) or **text map** (Word, Pages, Google Docs). List the visible text layers of both Figma frames (and the ATS frame, if there is one), or the paragraphs of the documents, map them to headline, summary, bullets per job, skills, recipient, body paragraphs and date, and pick the link colour (an accent already used in the letter). Only ask if a part is ambiguous. For documents, also check what can export PDFs here (LibreOffice, Google Drive, Pages on a Mac) and note it in `settings.md`.
 2. **Notion.** Build the Jobs tracking page exactly as `notion/applications-schema.md` says, in order: page title, icon and intro text, divider, inline Applications database (DDL as written, with the colours), its views (Pipeline, Next actions, the mentor tab if enabled, All), and the Mentor panel only if intros are enabled. Fetch the page at the end and check it matches. Save the data source URLs.
-3. **Files.** Write `config/profile.md`, `config/settings.md` and `config/sources.md` from the `.example.md` templates. Create the applications folder.
+3. **Files.** Write `config/profile.md`, `config/settings.md` and `config/sources.md` from the `.example.md` templates, with **Kit version** set to the current version at the top of `CHANGELOG.md`. Create the applications folder.
 4. **Schedule.** If they chose search days, offer a scheduled task; create it only if they say yes. Also offer the weekly review reminder (default Wednesday 12:30, section 5 of `notion/applications-schema.md`), only if they say yes.
 
 ## Finish
@@ -91,3 +91,18 @@ Then one optional question: "Sometimes you'll want to send your CV to a company 
 One short message: what was set up, a reminder to drag the **Pipeline** tab to the first place in Notion, and the next thing to say: **"Find me new roles"**.
 
 Things the form doesn't ask (industries to avoid, deal-breakers, relocation, notice period) can be added any time by saying "update my profile".
+
+## Update the kit
+
+Run when the user says "update the kit", "actualiza el kit" or similar. Their own files (`config/*.md`, `context/`, `.env`) are git-ignored, so an update never touches them.
+
+1. **Get the new version.**
+   - A clone of this repo (`git remote -v` shows `rsrdesign/job-search-kit`): `git pull`.
+   - A fork: add the original once with `git remote add upstream https://github.com/rsrdesign/job-search-kit`, then `git fetch upstream` and `git merge upstream/main`.
+   - A copy made with **Use this template** (its own history, so a merge would clash on every file): add `upstream` the same way and `git fetch upstream`. Check with `git log` and `git diff upstream/main --stat -- .claude scripts notion` whether the user changed any kit file themselves. If not, take the kit's files with `git checkout upstream/main -- .claude scripts notion docs examples config/*.example.md README.md CHANGELOG.md CLAUDE.md AGENTS.md LICENSE` and commit. If they did, treat it like a conflict (below).
+   - No git (a ZIP): download the new ZIP, unzip it next to the old folder, copy the user's `config/*.md` (not the `.example.md` files), `context/` and `.env` into it, and open the new folder. Ask before deleting anything.
+   - If git reports a conflict, the user changed a kit file (usually a skill). Don't overwrite it: show which file, offer to keep the kit's version and move their change into `config/` or `context/`, and wait for their answer.
+2. **What changed.** Read `CHANGELOG.md` from the top down to the user's **Kit version** (if it's missing, the last five entries). Summarise in a few lines, in their language, only what affects them.
+3. **New settings.** Compare each `config/*.example.md` with the user's file. For every key the user's file doesn't have, ask (same rules as the form: few questions, ready-made options, a default they can accept) or add the default with a comment if the template gives one. Never remove or rewrite their existing values.
+4. **Notion.** If the changelog mentions new properties or options in `notion/applications-schema.md`, offer to add them to their database. Add only what's missing; never rename or delete their properties.
+5. **Finish.** Write the new **Kit version** to `config/settings.md` and say in one line what's new to try.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.4 · 2026-12-17
+
+- **Update the kit.** Say "Update the kit" and your agent gets the latest version (a clone, a template copy, a fork or a ZIP), tells you what's new since yours, asks only about settings you don't have yet and offers to add new Notion fields. Your own files are never touched. `settings.md` now records your **Kit version**; if yours has none, the first update adds it. New **Updating** section in the README.
+
 ## 0.7.3 · 2026-12-17
 
 - **Two more remote boards: Jobicy and RemoteJobs.org.** Both are free, need no key and filter by country, so `job-search` can ask for design roles open to people in your country (and your region, for Jobicy) instead of the whole world. RemoteJobs.org is also searched by your keywords, because product roles often sit outside its design category. They're on by default in `sources.example.md`; delete a line to turn one off. Existing boards: add `Jobicy` and `RemoteJobs.org` to the **Source** options in Notion if you want them tagged.
