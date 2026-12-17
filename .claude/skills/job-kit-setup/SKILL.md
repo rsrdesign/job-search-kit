@@ -50,6 +50,7 @@ Offer options built from the CV:
 1. *Required.* Where is your CV designed?
    - **Figma** (the default for designers): link to your CV frame and your cover letter frame (right-click the frame → Copy link; one language is enough).
    - **Word, Pages or Google Docs**: the path or link to your base CV and, if you have one, your base cover letter. The kit duplicates them for each role and keeps your layout. No base letter? It makes one from the CV's styles (same fonts and colours).
+     - **Pages**: say this once: "Pages files can only be edited cleanly inside Pages. To let me do it for you, turn on Computer use (Claude desktop app → Settings → Computer use; it needs a recent macOS). Without it, I'll give you the exact changes to paste, or you can export your CV to Word once and I'll work on that copy." Write the answer in `settings.md` as `Pages editing: computer use | paste list | word`.
    - **Only a PDF / nothing designed**: text mode, with the CV in `context/`.
 2. ATS version (recommended): "Designed CVs with columns are hard for applicant tracking systems (ATS) to read. Do you have a one-column version for job portals?"
    - **Yes, in Figma or a document**: its link or path (Figma: one frame, or one per page). The kit tailors it with the same text as the designed CV.

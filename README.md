@@ -103,6 +103,7 @@ None of these are needed to start. Add them any time by telling your agent.
 | Extra | What it's for |
 |---|---|
 | **Figma** (and its MCP connected) | Tailor a designed CV and cover letter right in your Figma file. Without it, the kit works with Word, Pages, Google Docs or plain text. |
+| **Computer use** (Pages users) | Lets the agent edit your CV inside Pages on your Mac and export the PDF. Pages files can't be edited cleanly any other way. In the Claude desktop app: Settings → Computer use, switched on (needs a recent macOS). Without it, you get the changes as a paste list, or export your CV to Word once. |
 | **Companies you'd love to work for** | The kit checks their job boards directly (Greenhouse, Ashby, Lever). No key needed. |
 | **A free search key** ([SerpApi](https://serpapi.com), [Adzuna](https://developer.adzuna.com) or [Jooble](https://jooble.org/api/about)) | Find roles in your city at companies you don't know yet. Copy `.env.example` to `.env` and paste the key there, never in the chat. |
 | **A browser tool** (e.g. Claude in Chrome) | Read LinkedIn links, which block most direct reads, and download Figma PDFs if your setup can't reach figma.com. |
@@ -188,7 +189,7 @@ Job search/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.0**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.1**.
 
 ## License
 

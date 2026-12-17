@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 · 2026-12-17
+
+- **Pages needs Computer use.** Pages files can only be edited cleanly inside Pages: opened anywhere else they lose bullets, bold, fonts and page breaks. Setup now tells Pages users to switch on Computer use in the Claude desktop app (Settings → Computer use; it needs a recent macOS), so the agent can open the copy in Pages, edit it and export the PDF. Without it, the agent puts the copy in the company folder and gives you the exact changes to paste, or you export your CV to Word once and it works on that. New setting: `Pages editing`.
+
 ## 0.7.0 · 2026-12-16
 
 - **No "ATS" in file names.** The one-column CV, the one that goes to portals and forms, is now simply `Alex_Doe_CV.pdf`, and the designed version is `Alex_Doe_CV_Compact.pdf` (`_CV_Compacto.pdf` in Spanish). The PDF title follows: `Alex Doe · CV` and `Alex Doe · CV (Compact)`. Recruiters see the file name, and "ATS" reads like a version made to beat a filter rather than your CV. Without an ATS version, the designed CV keeps the plain `_CV.pdf`. If your designed CV isn't one page, pick another word in `settings.md`.

@@ -42,6 +42,7 @@ Text layers the kit is allowed to rewrite, by layer name. Everything else stays 
 
 - Format: {{docx | gdocs | pages}}
 - PDF export with: {{LibreOffice | Google Drive | Pages | Word | manual}}
+- Pages editing: {{computer use | paste list | word}}  <!-- only for Pages. computer use = the agent edits the copy in Pages on your Mac (needs Computer use switched on in the Claude desktop app and a recent macOS) -->
 
 | Language | Base CV (path or link) | Base cover letter (path or link) | Base ATS CV (optional) |
 |---|---|---|---|
