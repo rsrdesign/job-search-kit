@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.3 · 2026-12-17
+
+- **Two more remote boards: Jobicy and RemoteJobs.org.** Both are free, need no key and filter by country, so `job-search` can ask for design roles open to people in your country (and your region, for Jobicy) instead of the whole world. RemoteJobs.org is also searched by your keywords, because product roles often sit outside its design category. They're on by default in `sources.example.md`; delete a line to turn one off. Existing boards: add `Jobicy` and `RemoteJobs.org` to the **Source** options in Notion if you want them tagged.
+
 ## 0.7.2 · 2026-12-17
 
 - **LinkedIn from its URL.** If your agent has a browser where you're signed in to LinkedIn (e.g. Claude in Chrome), setup can now take your profile URL instead of the PDF: it reads your own profile and its detail pages once (experience, education, skills, projects, certifications), saves them as `context/linkedin.md` and asks you to check the summary. It's quicker, and the detail pages often hold more than the PDF. Only your own profile, read the way you would; the PDF stays as the fallback.

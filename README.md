@@ -189,7 +189,7 @@ Job search/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.2**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.3**.
 
 ## License
 

@@ -28,10 +28,12 @@ Keywords to filter titles (one per line):
 - UX Designer
 - Design Systems
 
-Boards: Himalayas, Arbeitnow. Turn one off by deleting its line:
+Boards: Himalayas, Arbeitnow, Jobicy, RemoteJobs.org. Turn one off by deleting its line:
 
 - himalayas
 - arbeitnow
+- jobicy
+- remotejobs
 
 ## 3. City search engines (optional, need a key)
 

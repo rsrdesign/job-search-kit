@@ -33,7 +33,7 @@ Description: "One card per job. Every active application has a next action with 
 | Salary | Text | As published, or "Not stated" (in the posting's language, e.g. "No indicado") |
 | Suggested salary | Text | Only when the posting has no salary: a realistic gross yearly range for that company type, size and level, plus a short why (e.g. `€50-55K · mid-size edtech, senior IC`). Not too high, so the application isn't filtered out, and never below the minimum salary in `profile.md`. A suggestion for forms and calls, not a fact from the posting |
 | Salary hint | Formula | Shows on To review cards only: the suggested salary with its why, or the published salary. It disappears once the card moves on, and stays in the detail |
-| Source | Select | Greenhouse, Ashby, Lever, Himalayas, Arbeitnow, Google Jobs, Adzuna, Jooble, LinkedIn, Indeed, Workable, Pasted link, Referral, Other. Anything the user pastes that isn't listed is "Pasted link" |
+| Source | Select | Greenhouse, Ashby, Lever, Himalayas, Arbeitnow, Jobicy, RemoteJobs.org, Google Jobs, Adzuna, Jooble, LinkedIn, Indeed, Workable, Pasted link, Referral, Other. Anything the user pastes that isn't listed is "Pasted link" |
 | Job link | URL | |
 | Posted | Date | |
 | Applied on | Date | Only when the user says they sent it |
@@ -64,7 +64,7 @@ CREATE TABLE (
   "Salary" RICH_TEXT,
   "Suggested salary" RICH_TEXT,
   "Salary hint" FORMULA('if(prop("Status") == "To review", if(not empty(prop("Suggested salary")), prop("Suggested salary"), if(empty(prop("Salary")) or prop("Salary") == "Not stated", "", prop("Salary") + " · published")), "")'),
-  "Source" SELECT('Greenhouse':green, 'Ashby':purple, 'Lever':blue, 'Himalayas':pink, 'Arbeitnow':orange, 'Google Jobs':blue, 'Adzuna':yellow, 'Jooble':brown, 'LinkedIn':purple, 'Indeed':blue, 'Workable':green, 'Pasted link':default, 'Referral':orange, 'Other':gray),
+  "Source" SELECT('Greenhouse':green, 'Ashby':purple, 'Lever':blue, 'Himalayas':pink, 'Arbeitnow':orange, 'Jobicy':red, 'RemoteJobs.org':gray, 'Google Jobs':blue, 'Adzuna':yellow, 'Jooble':brown, 'LinkedIn':purple, 'Indeed':blue, 'Workable':green, 'Pasted link':default, 'Referral':orange, 'Other':gray),
   "Job link" URL,
   "Posted" DATE,
   "Applied on" DATE,

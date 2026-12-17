@@ -1,6 +1,6 @@
 ---
 name: job-search
-description: Finds and filters roles for the user from company job boards (Greenhouse, Ashby, Lever), remote boards (Himalayas, Arbeitnow), optional city search (SerpApi, Adzuna, Jooble) and links they paste, scores the match 0 to 100 against config/profile.md, adds the good ones to Notion as To review and cleans up stale applications.
+description: Finds and filters roles for the user from company job boards (Greenhouse, Ashby, Lever), remote boards (Himalayas, Arbeitnow, Jobicy, RemoteJobs.org), optional city search (SerpApi, Adzuna, Jooble) and links they paste, scores the match 0 to 100 against config/profile.md, adds the good ones to Notion as To review and cleans up stale applications.
 ---
 
 # Job search
@@ -30,6 +30,9 @@ Scheduled or unattended runs can't answer permission prompts: pre-approve the jo
 2. **Remote job boards** (no key), filtered by the keywords in `sources.md`:
    - Himalayas: `https://himalayas.app/jobs/api` (paginate with `nextCursor`). Use `title`, `companyName`, `locationRestrictions`, `minSalary`/`maxSalary`/`currency`, `pubDate`, `applicationLink`.
    - Arbeitnow: `https://www.arbeitnow.com/api/job-board-api` (Europe). Use `title`, `company_name`, `location`, `remote`, `created_at`, `url`.
+   - Jobicy: `https://jobicy.com/api/jobs?industry=web-app-design&geo=<geo>&count=100` (Web, UI & UX Design; paginate with `nextCursor`, same filters). Repeat with `industry=design-multimedia` (Creative & Design) for brand and visual roles, and `industry=management` (Product & Operations) only if the target roles include product. `geo` is the user's country slug (e.g. `spain`), then a second call with their region (`europe` or `emea`) and `anywhere`. If a slug returns nothing, check `?get=locations` or `?get=industries`. Use `jobTitle`, `companyName`, `jobGeo`, `jobType`, `jobLevel`, `salaryMin`/`salaryMax`/`salaryCurrency`, `pubDate`, `url`. At most one run per hour.
+   - RemoteJobs.org: `https://remotejobs.org/api/v1/jobs?category=design&country=<ISO>&limit=50` (two-letter code, e.g. `ES`; page with `offset`). Add a call with `q=<keyword>` and no category for each keyword in `sources.md`, because product roles are often filed under `product-management` or `general`. Use `title`, `company.name`, `applicant_location_requirements`, `location_eligibility`, `salary_min`/`salary_max`/`salary_currency`/`salary_period`, `posted_at`, `url`. Listings appear about 72 hours after they go live; limit 200 requests an hour.
+   - Both boards ask you to keep their link on the listing: put their job URL in the card's **Link**, and the employer's own page in the notes once you find it.
    - Drop roles whose location restrictions exclude the user's country.
 3. **City search engines** (optional, only if the key exists in `.env`; never print keys):
    - SerpApi (Google Jobs): `https://serpapi.com/search.json?engine=google_jobs&q=<query>&location=<location>&hl=<hl>&gl=<gl>&api_key=$SERPAPI_KEY`
