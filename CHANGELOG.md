@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.5 · 2026-12-17
+
+- **Update reminder.** Every 14 days, at the start of a session, the agent checks the changelog on GitHub. If there's a newer version than yours, it adds one line to its answer suggesting "update the kit". It never updates on its own and doesn't repeat itself. Turn it off with `Update reminder: off` in `settings.md`. Copies from before 0.7.4 have no version saved yet: the first reminder appears after the first check, and "update the kit" adds the missing settings.
+
 ## 0.7.4 · 2026-12-17
 
 - **Update the kit.** Say "Update the kit" and your agent gets the latest version (a clone, a template copy, a fork or a ZIP), tells you what's new since yours, asks only about settings you don't have yet and offers to add new Notion fields. Your own files are never touched. `settings.md` now records your **Kit version**; if yours has none, the first update adds it. New **Updating** section in the README.

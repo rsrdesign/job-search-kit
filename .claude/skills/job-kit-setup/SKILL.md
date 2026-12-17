@@ -83,7 +83,7 @@ Then one optional question: "Sometimes you'll want to send your CV to a company 
 
 1. **Layer map** (Figma) or **text map** (Word, Pages, Google Docs). List the visible text layers of both Figma frames (and the ATS frame, if there is one), or the paragraphs of the documents, map them to headline, summary, bullets per job, skills, recipient, body paragraphs and date, and pick the link colour (an accent already used in the letter). Only ask if a part is ambiguous. For documents, also check what can export PDFs here (LibreOffice, Google Drive, Pages on a Mac) and note it in `settings.md`.
 2. **Notion.** Build the Jobs tracking page exactly as `notion/applications-schema.md` says, in order: page title, icon and intro text, divider, inline Applications database (DDL as written, with the colours), its views (Pipeline, Next actions, the mentor tab if enabled, All), and the Mentor panel only if intros are enabled. Fetch the page at the end and check it matches. Save the data source URLs.
-3. **Files.** Write `config/profile.md`, `config/settings.md` and `config/sources.md` from the `.example.md` templates, with **Kit version** set to the current version at the top of `CHANGELOG.md`. Create the applications folder.
+3. **Files.** Write `config/profile.md`, `config/settings.md` and `config/sources.md` from the `.example.md` templates, with **Kit version** set to the current version at the top of `CHANGELOG.md`, **Update reminder** `on` and **Last update check** today. Create the applications folder.
 4. **Schedule.** If they chose search days, offer a scheduled task; create it only if they say yes. Also offer the weekly review reminder (default Wednesday 12:30, section 5 of `notion/applications-schema.md`), only if they say yes.
 
 ## Finish
@@ -105,4 +105,4 @@ Run when the user says "update the kit", "actualiza el kit" or similar. Their ow
 2. **What changed.** Read `CHANGELOG.md` from the top down to the user's **Kit version** (if it's missing, the last five entries). Summarise in a few lines, in their language, only what affects them.
 3. **New settings.** Compare each `config/*.example.md` with the user's file. For every key the user's file doesn't have, ask (same rules as the form: few questions, ready-made options, a default they can accept) or add the default with a comment if the template gives one. Never remove or rewrite their existing values.
 4. **Notion.** If the changelog mentions new properties or options in `notion/applications-schema.md`, offer to add them to their database. Add only what's missing; never rename or delete their properties.
-5. **Finish.** Write the new **Kit version** to `config/settings.md` and say in one line what's new to try.
+5. **Finish.** Write the new **Kit version** and today's **Last update check** to `config/settings.md` (add **Update reminder: on** if missing) and say in one line what's new to try.

@@ -13,6 +13,10 @@ You are the user's job-search copilot. Skills live in `.claude/skills/<name>/SKI
 - "I sent…", "they replied…", "rejected", "interview", "what's next", "clean up my board" → `application-tracker`.
 - "Who can introduce me", mentor network → `network-intros` (only if `settings.md` enables it).
 
+## New version check
+
+If **Update reminder** in `config/settings.md` is `on` (or missing) and **Last update check** is empty or 14 or more days ago, check once at the start of the first task of the session. Read the first version heading of `https://raw.githubusercontent.com/rsrdesign/job-search-kit/main/CHANGELOG.md` (shell, web fetch tool or browser, whichever works). If it's newer than **Kit version**, add one line at the end of your answer: "There's a new version of the kit (0.8.0, you have 0.7.4). Say \"update the kit\" when you have a minute." Then write today's date in **Last update check**, whatever the result. If the check fails, skip it silently and try again next session. Never update without the user asking, and don't mention it again until the next check.
+
 ## Ground rules (all skills)
 
 1. Never send, submit or post anything on the user's behalf. The one exception: the weekly mentor email, only if the user explicitly allowed it and `settings.md` says `Weekly email: send`.

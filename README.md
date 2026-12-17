@@ -191,6 +191,8 @@ Job search/
 
 The kit keeps improving. Your copy doesn't change on its own: when you want the new version, say **"Update the kit"**. Your agent gets the latest files, tells you what's new since your version, asks only about new settings, and offers to add any new Notion fields. Your profile, settings, CV and keys are never touched: they're git-ignored.
 
+Every 14 days the agent checks whether there's a newer version and, if so, mentions it once at the end of an answer. It never updates on its own. To turn the reminder off, set `Update reminder: off` in `config/settings.md`.
+
 - **Cloned:** one step (`git pull`).
 - **Fork or Use this template:** the first update links your copy to this repo; after that it's just as quick.
 - **ZIP:** the agent unzips the new version next to the old one and moves your `config/` and `context/` across.
@@ -199,7 +201,7 @@ Keep your own changes in `config/` and `context/`. If you edit a skill, an updat
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.4**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.5**.
 
 ## License
 

@@ -3,6 +3,8 @@
 > Filled in by `job-kit-setup`. Technical wiring only; personal facts go in `profile.md`.
 
 - Kit version: {{0.0.0}}  <!-- written by setup and by "update the kit"; used to show what changed since -->
+- Update reminder: {{on | off}}  <!-- default on: every 14 days, checks for a newer version and mentions it once -->
+- Last update check: {{YYYY-MM-DD}}
 
 ## CV source
 
