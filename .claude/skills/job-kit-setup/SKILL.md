@@ -29,7 +29,9 @@ If Figma or Notion are missing, explain the fix in one line and continue; the fo
 ## Step 1 of 4 · About you
 
 1. *Required.* "Share your CV": a file in `context/`, a PDF path, a link, or paste the text.
-2. Your LinkedIn profile as PDF (recommended): on LinkedIn, open your profile → **More** → **Save to PDF**, and drop it in `context/`. Agents can't read linkedin.com pages, so the URL alone isn't enough.
+2. Your LinkedIn profile (recommended), one of these:
+   - **Your profile URL**, if your agent has a browser tool where you're signed in to LinkedIn (e.g. Claude in Chrome). The agent opens your own profile and its detail pages (`/details/experience/`, `/details/education/`, `/details/skills/`, `/details/projects/`, `/details/certifications/`), reads what's there and saves it as `context/linkedin.md`, with the date. Show the user a short summary and ask them to check it. Only their own profile, read once like they would: no other profiles, no searches, nothing sent.
+   - **The PDF** otherwise (or if the pages don't load): on LinkedIn, open your profile → **More** → **Save to PDF**, and drop it in `context/`. Plain fetch tools can't read linkedin.com, so the URL alone is only enough with a signed-in browser.
 3. Portfolio or website URL (the only link used in cover letters). If your portfolio is a PDF, drop it in `context/` too.
 
 Then read the CV, the LinkedIn PDF, the website (if the fetch tool can reach it) and everything in `context/`, and pre-fill: name, current title, years of experience, languages, achievements with numbers, skills, tools. People rarely put everything in their CV, so these extra sources usually add clients, projects and numbers the CV leaves out.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2 · 2026-12-17
+
+- **LinkedIn from its URL.** If your agent has a browser where you're signed in to LinkedIn (e.g. Claude in Chrome), setup can now take your profile URL instead of the PDF: it reads your own profile and its detail pages once (experience, education, skills, projects, certifications), saves them as `context/linkedin.md` and asks you to check the summary. It's quicker, and the detail pages often hold more than the PDF. Only your own profile, read the way you would; the PDF stays as the fallback.
+
 ## 0.7.1 · 2026-12-17
 
 - **Pages needs Computer use.** Pages files can only be edited cleanly inside Pages: opened anywhere else they lose bullets, bold, fonts and page breaks. Setup now tells Pages users to switch on Computer use in the Claude desktop app (Settings → Computer use; it needs a recent macOS), so the agent can open the copy in Pages, edit it and export the PDF. Without it, the agent puts the copy in the company folder and gives you the exact changes to paste, or you export your CV to Word once and it works on that. New setting: `Pages editing`.

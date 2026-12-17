@@ -31,7 +31,7 @@ No Figma, no Notion, no keys. Download the repo (see step 1 below), open the fol
    ```
 
    Or on GitHub click **Use this template** (your own copy) or **Code → Download ZIP**, unzip it and open the folder with your agent.
-2. **Add your CV.** Drop it into the kit's `context/` folder. Also add your LinkedIn profile as a PDF if you can (on LinkedIn: your profile → **More → Save to PDF**): it often has roles and projects your CV leaves out.
+2. **Add your CV.** Drop it into the kit's `context/` folder. Also share your LinkedIn profile: its URL if your agent has a browser where you're signed in to LinkedIn (it reads your own profile once and saves it in `context/`), or the PDF (your profile → **More → Save to PDF**). It often has roles and projects your CV leaves out.
 3. **Say "Set up my job search kit".** It reads your CV first, then asks only what it can't work out, in a short 4-step form (about 5 minutes):
 
    | Step | Asks |
@@ -106,7 +106,7 @@ None of these are needed to start. Add them any time by telling your agent.
 | **Computer use** (Pages users) | Lets the agent edit your CV inside Pages on your Mac and export the PDF. Pages files can't be edited cleanly any other way. In the Claude desktop app: Settings → Computer use, switched on (needs a recent macOS). Without it, you get the changes as a paste list, or export your CV to Word once. |
 | **Companies you'd love to work for** | The kit checks their job boards directly (Greenhouse, Ashby, Lever). No key needed. |
 | **A free search key** ([SerpApi](https://serpapi.com), [Adzuna](https://developer.adzuna.com) or [Jooble](https://jooble.org/api/about)) | Find roles in your city at companies you don't know yet. Copy `.env.example` to `.env` and paste the key there, never in the chat. |
-| **A browser tool** (e.g. Claude in Chrome) | Read LinkedIn links, which block most direct reads, and download Figma PDFs if your setup can't reach figma.com. |
+| **A browser tool** (e.g. Claude in Chrome) | Read your own LinkedIn profile from its URL and LinkedIn job links, which block most direct reads, and download Figma PDFs if your setup can't reach figma.com. |
 | **Access to your Downloads folder** | When PDFs come from Figma through the browser, they land in Downloads first and the agent moves them to each company folder. |
 | **Your LinkedIn connections** (or a mentor's, with consent) | After you apply, see who you already know at the company. [How to export them](context/README.md#exporting-linkedin-connections-as-a-csv). |
 | **Scheduled searches** | The search runs on its own, e.g. Monday and Wednesday at 8:30 (with the computer on), plus a weekly reminder of what's waiting. |
@@ -189,7 +189,7 @@ Job search/
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.1**.
+See [CHANGELOG.md](CHANGELOG.md). Current version: **0.7.2**.
 
 ## License
 
